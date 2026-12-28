@@ -1,0 +1,15 @@
+{
+  "name": "brain-arena",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter @brain-arena/web --filter @brain-arena/api dev",
+    "dev:web": "pnpm --filter @brain-arena/web dev",
+    "dev:api": "pnpm --filter @brain-arena/api dev",
+    "build": "pnpm --recursive build",
+    "test": "pnpm --recursive test",
+    "lint": "pnpm --recursive lint",
+    "db:generate": "pnpm --filter @brain-arena/api db:generate",
+    "db:migrate": "pnpm --filter @brain-arena/api db:migrate"
+  },
+  "packageManager": "pnpm@10.34.10"
+}
